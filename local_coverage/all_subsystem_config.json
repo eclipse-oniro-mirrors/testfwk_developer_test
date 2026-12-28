@@ -1976,5 +1976,18 @@
     "path": [
       "vendor/huawei/foundation/communication/fusion_communication_framework"
     ]
+  },
+  "graphic_effect": {
+    "name": "graphic_effect",
+    "path": [
+      "vendor/huawei/foundation/graphic/graphic_effect"
+    ]
+  },
+  "drivers_peripheral_displayengine": {
+    "name": "drivers_peripheral_displayengine",
+    "path": [
+      "vendor/huawei/chipset/modules/displayengine",
+      "vendor/huawei/drivers/peripheral/displayengine"
+    ]
   }
 }
